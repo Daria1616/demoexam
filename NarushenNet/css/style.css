@@ -1,0 +1,288 @@
+/* style.css - дополнительные стили для статусов */
+
+/* Легенда статусов */
+.status-legend {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.status-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.status-badge {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+}
+
+.status-new {
+    background-color: #6c757d; /* серый - Новая заявка */
+}
+
+.status-completed {
+    background-color: #28a745; /* зеленый - Услуга оказана */
+}
+
+.status-cancelled {
+    background-color: #dc3545; /* красный - Услуга отменена */
+}
+
+/* Кастомные цвета для статусов */
+.bg-secondary {
+    background-color: #6c757d !important; /* серый */
+}
+
+.bg-success {
+    background-color: #28a745 !important; /* зеленый */
+}
+
+.bg-danger {
+    background-color: #dc3545 !important; /* красный */
+}
+
+/* ========== ФИОЛЕТОВАЯ ТЕМА ========== */
+
+/* Основные цвета темы */
+:root {
+    --primary-purple: #7c3aed; /* Основной фиолетовый */
+    --primary-purple-dark: #5b21b6; /* Тёмный фиолетовый */
+    --primary-purple-light: #8b5cf6; /* Светлый фиолетовый */
+    --secondary-purple: #c084fc; /* Вторичный фиолетовый/лавандовый */
+    --secondary-purple-dark: #a855f7; /* Тёмный вторичный */
+    --accent-color: #f0abfc; /* Акцентный розово-фиолетовый */
+}
+
+/* Остальные стили... */
+body {
+    background-color: #faf5ff; /* Очень светлый лавандовый фон */
+}
+
+.card-header.bg-primary {
+    background-color: var(--primary-purple) !important; /* Фиолетовый */
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.badge.bg-info {
+    background-color: var(--secondary-purple) !important; /* Лавандовый */
+    color: #1f2937;
+}
+
+.badge.bg-warning {
+    background-color: #f59e0b !important; /* Тёплый янтарный */
+    color: #1f2937;
+}
+
+/* Анимации для карточек */
+.card {
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-color: #e5e7eb;
+    background-color: #ffffff;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(124, 58, 237, 0.15) !important; /* Фиолетовая тень */
+}
+
+/* Специальные стили для навигации */
+.navbar-nav .nav-link {
+    padding: 0.5rem 1rem;
+    color: rgba(255, 255, 255, 0.95) !important; /* Белый текст */
+    font-weight: 500;
+}
+
+/* Навигационная панель - тёмно-фиолетовая */
+.navbar-dark.bg-primary {
+    background-color: var(--primary-purple-dark) !important; /* Тёмный фиолетовый */
+}
+
+/* Активная ссылка в навигации */
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+    color: #ffffff !important;
+}
+
+/* Стили для контейнера карточек в админке */
+.row-cols-lg-3 .card {
+    min-height: 100%;
+}
+
+/* Стили для полей форм в карточках */
+.form-control, .form-select {
+    border-color: #d1d5db;
+    background-color: #ffffff;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-purple); /* Фиолетовый акцент */
+    box-shadow: 0 0 0 0.2rem rgba(124, 58, 237, 0.25) !important; /* Фиолетовая тень */
+}
+
+/* Кнопки с фиолетовым акцентом */
+.btn-primary {
+    background-color: var(--primary-purple);
+    border-color: var(--primary-purple);
+    color: #ffffff;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-purple-dark);
+    border-color: var(--primary-purple-dark);
+}
+
+.btn-outline-primary {
+    color: var(--primary-purple);
+    border-color: var(--primary-purple);
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-purple);
+    border-color: var(--primary-purple);
+    color: #ffffff;
+}
+
+/* Второстепенные кнопки - лавандовые */
+.btn-info {
+    background-color: var(--secondary-purple);
+    border-color: var(--secondary-purple);
+    color: #1f2937;
+}
+
+.btn-info:hover {
+    background-color: var(--secondary-purple-dark);
+    border-color: var(--secondary-purple-dark);
+    color: #ffffff;
+}
+
+/* Адаптивные отступы */
+@media (max-width: 768px) {
+    .navbar-nav {
+        text-align: center;
+    }
+    
+    .card {
+        margin-bottom: 1rem;
+    }
+    
+    .status-legend {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .navbar-nav .nav-link {
+        padding: 0.75rem 1rem;
+    }
+}
+
+/* Стили для футера */
+footer {
+    margin-top: auto;
+    background-color: #1f2937 !important; /* Тёмный фон */
+}
+
+/* Дополнительные утилиты */
+.shadow-sm {
+    box-shadow: 0 .125rem .25rem rgba(124, 58, 237, 0.075) !important;
+}
+
+.shadow {
+    box-shadow: 0 .5rem 1rem rgba(124, 58, 237, 0.15) !important;
+}
+
+/* Дополнительные фиолетовые акценты */
+.text-primary {
+    color: var(--primary-purple) !important;
+}
+
+.text-info {
+    color: var(--secondary-purple-dark) !important;
+}
+
+.border-primary {
+    border-color: var(--primary-purple) !important;
+}
+
+.border-info {
+    border-color: var(--secondary-purple) !important;
+}
+
+/* Фон для выделенных элементов */
+.bg-light-primary {
+    background-color: rgba(124, 58, 237, 0.1) !important;
+}
+
+.bg-light-info {
+    background-color: rgba(192, 132, 252, 0.1) !important;
+}
+
+/* Улучшение контраста для заголовков */
+h1, h2, h3, h4, h5, h6 {
+    color: #1f2937;
+}
+
+h1.text-center {
+    color: var(--primary-purple-dark) !important; /* Фиолетовый для главных заголовков */
+}
+
+/* Стили для кнопок навигации на мобильных */
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 0.95%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Цвета для таблиц */
+.table-primary {
+    background-color: rgba(124, 58, 237, 0.1) !important;
+}
+
+/* Кастомные стили для alert сообщений */
+.alert-primary {
+    background-color: rgba(124, 58, 237, 0.1);
+    border-color: var(--primary-purple);
+    color: var(--primary-purple-dark);
+}
+
+.alert-info {
+    background-color: rgba(192, 132, 252, 0.1);
+    border-color: var(--secondary-purple);
+    color: var(--secondary-purple-dark);
+}
+
+/* Градиенты для особых элементов */
+.gradient-purple {
+    background: linear-gradient(135deg, var(--primary-purple), var(--secondary-purple));
+    color: white;
+}
+
+/* Ховер эффекты для ссылок */
+a:not(.nav-link):hover {
+    color: var(--primary-purple-dark) !important;
+}
+
+/* Активные табы */
+.nav-tabs .nav-link.active {
+    color: var(--primary-purple);
+    border-bottom-color: var(--primary-purple);
+}
+
+/* Прогресс-бары */
+.progress-bar.bg-primary {
+    background-color: var(--primary-purple) !important;
+}
+
+.progress-bar.bg-info {
+    background-color: var(--secondary-purple) !important;
+}
